@@ -1,0 +1,518 @@
+20250730	07:27:24	e0889e2c-1969-4783-9d27-ce145bb3a1df	GET	undefined	/index
+20250730	07:27:29	4d0bafd8-9f50-40ff-9a4d-effae690c6dc	GET	undefined	/index
+20250730	07:30:41	6d06c3ab-a820-4991-a4de-9aef3a3ec826	GET	undefined	/index
+20250730	07:30:42	0974a8b3-040c-441c-9aad-9d9dc4960690	GET	undefined	/css/style.css
+20250730	17:29:20	4ef1e5e4-053c-4bdb-bc69-e1b23466a071	GET	undefined	/index
+20250730	17:29:21	a5d44989-c43e-4817-902a-6dc511187765	GET	undefined	/css/style.css
+20250730	17:29:34	d223c50b-b771-4bf5-aa20-b47ed033b4c0	GET	undefined	/i
+20250730	22:07:58	1f266a82-8ad6-48e6-aac4-f99a405eb153	GET	undefined	/dave
+20250730	22:28:20	c3d5f629-cf7a-4be9-828f-784a56280c73	GET	undefined	/subdir/
+20250730	22:28:20	b61e6a37-52b1-4f70-95b1-1da5c73ef213	Error": ENOENT: no such file or directory, stat 'C:\Users\hp\Desktop\PREP\subdir\views\index.html'
+20250730	22:28:30	0026b438-07df-4c8e-b782-02f43bd5d68b	GET	undefined	/subdir/dave
+20250730	22:28:53	b1cd3603-7caa-45da-b3c3-54e979eb36ba	GET	undefined	/subdir/404.html
+20250730	22:47:57	e084b272-17fe-4b84-9791-4c5c4b832a23	GET	undefined	/
+20250730	22:47:58	9a0150bd-7cb9-4ebe-9082-2d0e9ee6a321	GET	undefined	/css/style.css
+20250730	22:48:11	dcaa7591-5414-43c9-b409-9725fd0050fb	GET	undefined	/new-page.html
+20250730	22:48:12	40e133e9-461f-4f1e-b325-61217f04f038	GET	undefined	/img/balck.jpg
+20250730	22:48:12	78221d64-439e-4d9c-9a7b-864259821673	GET	undefined	/css/style.css
+20250730	22:51:52	c8e33643-5365-4ddb-8ef4-5659ab0ba0a5	GET	undefined	/new-page.html
+20250730	22:51:53	8959879c-5db0-4d82-9e70-e6bc844fb97e	GET	undefined	/css/style.css
+20250730	22:51:53	dad807a9-01d5-4158-9885-201838cef61e	GET	undefined	/img/balck.jpg
+20250730	22:52:31	8c974d68-7b4c-4d0a-bc34-c5c948539037	GET	undefined	/new-page.html
+20250730	22:52:31	021bb720-5110-4766-b5d1-af79b94c2e0e	GET	undefined	/css/style.css
+20250730	22:52:31	62f0488e-2b54-48ad-863d-69555945fbcb	GET	undefined	/img/black.jpg
+20250730	22:53:28	a44523fc-9cc3-4a2a-afc3-ab698e5424f2	GET	undefined	/new-page.html
+20250730	22:53:28	641cf29d-09a7-49a2-930c-832e2d3c9d37	GET	undefined	/css/style.css
+20250730	22:53:28	42dc7fea-0890-4e41-88cf-31c05530234b	GET	undefined	/img/black.jpg
+20250730	22:53:58	08560ebe-2a6f-4a94-9322-3a527a454b7e	GET	undefined	/new-page.html
+20250730	22:53:58	9e9b6ec8-505b-491c-b231-01f4a521d417	GET	undefined	/css/style.css
+20250730	22:53:58	df2392d4-7e3a-4416-bf0e-83d074a91dc5	GET	undefined	/img/black.jpg
+20250730	22:54:17	debe2746-03e4-4f77-87ea-62910ee176e1	GET	undefined	/new-page.html
+20250730	22:54:17	aa443a88-99c1-436c-af0e-2a6410b1c30d	GET	undefined	/css/style.css
+20250730	22:54:17	74a606fc-cc98-4448-926e-b8e0bed2faf0	GET	undefined	/img/black.jpg
+20250730	22:55:31	9238d0ed-c27d-411a-af8c-2f930fbe8eb7	GET	undefined	/new-page.html
+20250730	22:55:31	2d3a01de-3388-490d-a44a-0af1cd9406a2	GET	undefined	/css/style.css
+20250730	22:55:31	18028dec-4ada-458c-ae88-c6a7bcc0ad42	GET	undefined	/img/black.jpg
+20250731	02:57:53	8f5280fa-6380-42d7-a8da-91811b876599	GET	undefined	/employees
+20250731	03:18:46	b687d6da-de03-4f77-b95b-75ac9cd4f875	POST	undefined	/employees
+20250731	03:18:46	ae1eee36-ad33-4f12-a9d4-8db2b56770a6	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	03:19:24	40f99f7a-99c1-497b-a2b9-4d977a4cc450	POST	undefined	/employees
+20250731	03:19:24	a562dbd7-4e68-46a4-bcfc-7e9a12de2f88	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	03:19:31	6a1e39a4-16ba-4b3d-83da-4b019455b6f0	GET	undefined	/employees
+20250731	03:19:37	9fa30498-05c1-4e67-a624-6e56e6c5bc45	GET	undefined	/employees
+20250731	03:19:49	90d65495-4b06-4a2c-8106-c5a6d1388f18	POST	undefined	/employees
+20250731	03:19:49	07a08f2e-8ceb-4030-bc7d-128dde3aa159	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	03:38:15	4d07d871-9d2c-48f2-86b4-da334f5f54a4	GET	undefined	/employees
+20250731	03:41:53	872e1ebe-67b5-4651-b9ad-670c461b9aad	POST	undefined	/employees
+20250731	03:41:53	b225904c-bdac-4e70-b2e5-7e29f21aa736	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	03:42:55	0f8aac97-e152-45a9-9d81-e1e4ae5d8ebf	POST	undefined	/employees
+20250731	03:42:55	0835aec6-6748-41af-8881-fb0d8df8e7aa	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	03:43:11	85dc0a35-9ec3-4032-a9da-a94261b9c467	PUT	undefined	/employees
+20250731	03:43:11	945aee9d-bd30-448d-87b6-ec42a738b16b	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	03:43:44	c79234a1-32d8-4dfc-886d-dc34fff2d77d	PUT	undefined	/employees
+20250731	03:43:44	0af5065c-81c6-4e64-ada4-7adc31bf215d	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	03:43:44	3cf7e6b4-3a04-40b4-999b-b647cb1d914a	PUT	undefined	/employees
+20250731	03:43:44	99fcca5f-07db-43a8-8012-0abb700fec4b	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	03:43:59	e4f64c0f-8ff8-4da4-b4c1-a79766e8572f	DELETE	undefined	/employees
+20250731	03:43:59	bf4241db-e301-463b-85f8-5c89df488b83	TypeError": Cannot read properties of undefined (reading 'id')
+20250731	03:44:18	e7299637-c0bd-4d5a-a8d8-b09081eefb81	GET	undefined	/employees
+20250731	03:44:28	db8a13dd-234f-4ef3-a3a8-470208104cc0	POST	undefined	/employees
+20250731	03:44:28	8456c554-0ee8-4f3f-86d4-c0950e0b4063	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:12:51	987a343b-ad42-4c62-abfe-68b1f8aaea52	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:12:58	2408e380-a7f6-48a5-a3b3-75a35f24908e	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:13:04	799cd16c-3d32-42a0-8e1b-07e1aa622ce8	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:13:06	998cd596-56bb-4ff6-b290-ba0a0980173f	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:13:21	efc738da-cc10-4617-8280-e4e96b93fa48	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:13:26	0eceb9ed-7a34-4631-bb9b-c0ef87ab39fd	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:13:27	9737f98f-4876-4491-a6fc-87062d71a898	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:13:33	d582a739-9eec-425b-b88a-63ef5177cab0	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:13:35	689fd2eb-aa70-4096-96c3-834e7213f0ec	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:24:24	7638ec9e-22d3-41c5-a1e8-603d2d54c49d	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:26:49	3912f01c-714f-49f4-b021-644e16249a3f	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:27:38	8971e455-fde7-43c0-b22c-844a6bc1871b	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:28:05	10d985c8-1529-4b55-91cc-adf77bf54520	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:29:23	929c1547-b413-4611-a51b-6a1322b7dc34	TypeError": Cannot read properties of undefined (reading 'id')
+20250731	04:29:34	57eb3fe8-79e9-4006-a057-07f95e5e84f2	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:29:40	e9de48c4-6750-479d-9559-8b25e287d322	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:49:22	4a670ed3-641b-4812-bc08-183c0e99fac1	POST	undefined	/employees
+20250731	04:49:22	f861fd3b-e927-4152-a59f-8cf52904b854	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:49:23	cc67fbd3-2c0c-4dcd-9760-3be9d8da4279	POST	undefined	/employees
+20250731	04:49:23	a152fa86-4914-4151-9f91-39296043e360	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	04:49:28	7d531407-d90a-4452-85b9-1cb407590426	GET	undefined	/employees
+20250731	04:50:51	99191cb9-8ae5-46b8-8a06-8c0e6808f3e5	GET	undefined	/employees
+20250731	04:51:00	2517b31f-f1de-4eb4-bca2-2651e66ffb02	DELETE	undefined	/employees
+20250731	04:51:00	f6684dd1-ec9f-419e-9cf1-561c29944808	TypeError": Cannot read properties of undefined (reading 'id')
+20250731	04:58:43	ab93b998-514f-42d5-bc80-7fa4d1443a44	DELETE	undefined	/employees
+20250731	04:58:43	03fdf933-0294-4c4c-bd2f-cf719ff43f98	TypeError": Cannot read properties of undefined (reading 'id')
+20250731	04:58:49	8302d73f-5ace-4196-adfb-e4bedbb7397b	GET	undefined	/employees
+20250731	05:00:38	9ffcb151-4517-485c-93d6-808e993d70ae	POST	undefined	/employees
+20250731	05:00:38	5141ee60-fbdc-42c6-a4f0-d727010a32c6	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	05:03:02	af8b184d-361e-4ace-ab94-2a58c17d7651	POST	undefined	/employees
+20250731	05:03:02	ae70c217-532e-45c7-a040-c759db04ac95	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	05:03:11	359a1f9b-8757-4fa7-afb5-f054f3b64cff	POST	undefined	/employees
+20250731	05:03:11	a3e9ad29-0fd7-45eb-82a3-0bb29e777a9f	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	05:26:33	33198e7a-cb93-4fbd-800f-a8803c24b996	PUT	undefined	/employees
+20250731	05:26:33	9de1807e-bbbd-4624-b653-db59f4ef547b	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	10:42:02	90c6a5f0-a29a-4a26-a425-732d4d622971	PUT	undefined	/employees
+20250731	10:42:07	9b250032-2015-42b0-acce-b08bf5209deb	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	10:50:35	a17312f2-deb4-4540-8e00-2613918c37e3	GET	undefined	/employees
+20250731	10:53:11	3fbde0c0-9ace-4930-9b59-6e80587dbdf9	POST	undefined	/employees
+20250731	10:53:11	e013ecea-acec-4911-b0ad-1a1253bf14f4	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250731	10:58:39	09aac8be-cb38-4370-a742-ff7ed3257be0	POST	undefined	/employees
+20250731	10:58:55	8b721eab-1169-44ed-af81-8c9d9093d702	PUT	undefined	/employees
+20250731	10:59:01	fe8aba42-6a83-406c-9eb9-8b28208b6bcb	DELETE	undefined	/employees
+20250731	11:16:05	a482cef1-145a-4b32-a204-7a7e6277cf4a	DELETE	undefined	/employees
+20250731	11:24:56	a2b41b31-757c-4fe4-96b4-811f593f98c5	POST	undefined	/employees
+20250731	11:25:23	b0887502-8967-4817-8e0a-f022893ba15f	PUT	undefined	/employees
+20250731	11:25:53	3b081c18-2de4-4d28-a0aa-09868a60051c	PUT	undefined	/employees
+20250731	11:25:56	0429d5f1-33dd-46af-a8cd-3edbd9a76633	PUT	undefined	/employees
+20250731	11:26:13	d7818e57-d557-436d-a200-13eb42bb64f0	PUT	undefined	/employees
+20250731	11:28:28	98479dd2-c17c-4de9-aab0-f7a5026e1f21	GET	undefined	/employees
+20250731	11:28:43	71c99172-df33-4e0c-a3b6-e86350de030b	POST	undefined	/employees
+20250731	11:28:50	1f206d12-bb7e-4af5-800f-36c3e0c502f6	PUT	undefined	/employees
+20250731	11:31:07	d4a6ccf6-f75a-4f59-a3a0-c2786dd3f1cd	DELETE	undefined	/employees
+20250731	11:32:16	a488508f-0472-4389-aa29-8557ed2f4d86	DELETE	undefined	/employees/1
+20250731	11:32:27	0de4bea1-c323-40cf-b124-3749c05b6193	GET	undefined	/employees/1
+20250801	22:58:33	c5558f47-c95e-40a5-a182-780cdbadabe0	GET	undefined	/employees
+20250801	23:02:41	93722f7c-bca6-4461-bfc6-2a0f1201b09f	POST	undefined	/employees
+20250801	23:02:41	05e51ed0-ef46-4f9e-963d-00bcc316b47c	TypeError": Cannot read properties of undefined (reading 'firstname')
+20250801	23:07:07	4885c509-b23d-4769-b1af-73791e07d056	POST	undefined	/employees
+20250801	23:07:08	365415fa-703a-417b-a6d5-4d5d240c1e9e	SyntaxError": Expected property name or '}' in JSON at position 1 (line 1 column 2)
+20250801	23:07:21	230d72f5-0c20-4543-85d7-256ffed8cd0c	POST	undefined	/employees
+20250801	23:07:21	7aa7b582-f2a7-48a9-a4cd-820b0dea6670	SyntaxError": Expected property name or '}' in JSON at position 1 (line 1 column 2)
+20250801	23:08:35	da823931-c115-4a99-a3f0-012682dc8a1b	POST	undefined	/employees
+20250801	23:08:35	98b85891-c83f-477f-868a-4d5d63e85585	SyntaxError": Expected property name or '}' in JSON at position 1 (line 1 column 2)
+20250801	23:10:39	caf9a807-4e0d-4727-a3d4-0352d26558cd	POST	undefined	/employees
+20250801	23:13:29	372b0020-b0e2-4143-b39f-802af60b69a5	GET	undefined	/employees
+20250801	23:14:43	bb840f6e-94d4-4d3c-8945-bc6ac603ea7a	PUT	undefined	/employees
+20250801	23:14:43	1e1f4284-5eb1-41d5-abab-57b2137cbd0e	TypeError": Cannot read properties of undefined (reading 'id')
+20250801	23:15:37	a8b9388a-eea3-4a4a-a1f8-3481bc32356e	PUT	undefined	/employees
+20250801	23:17:57	1054fe43-41b9-4363-b8b7-9226dc4dce67	DELETE	undefined	/employees
+20250801	23:17:57	a5388b6d-9bd9-4f3e-b62c-64a7f7d88f70	TypeError": data.employee is not a function
+20250801	23:31:09	ce6c7dc6-1c2e-4727-97ea-2a33bb262cb8	DELETE	undefined	/employees
+20250801	23:31:09	5e68afbd-84b7-4cc1-9542-e69c8d985317	TypeError": data.employee is not a function
+20250801	23:31:10	c49824cb-efcd-40ee-95c1-626b7dd50f17	DELETE	undefined	/employees
+20250801	23:31:10	7e7b9af4-5f95-469a-b104-bb161ccd11dd	TypeError": data.employee is not a function
+20250801	23:31:11	83d8f859-6d89-49ab-9012-60fd2378cb64	DELETE	undefined	/employees
+20250801	23:31:11	bd6b41c5-6c32-4db2-9ad9-43efed558eb8	TypeError": data.employee is not a function
+20250801	23:31:12	5c44055c-78e1-4782-a82d-5ef0f26204c7	DELETE	undefined	/employees
+20250801	23:31:12	d233ed48-fc98-44e6-9002-4851e203ca8a	TypeError": data.employee is not a function
+20250801	23:57:21	1e207a07-3c5b-4f5e-9e95-843cea633c45	DELETE	undefined	/employees
+20250801	23:59:25	1909569a-b6f5-4e36-9bf1-53d42f179eb1	DELETE	undefined	/employees
+20250802	00:07:54	49bb9dc1-e6a1-4d45-9ef4-1ff5a3ebc691	DELETE	undefined	/employees
+20250802	00:08:02	8999932d-74fb-4f84-9489-060c7d2febaf	DELETE	undefined	/employees
+20250802	00:29:53	53c1cacc-fcf1-45a0-a7d3-cff5efee7c04	DELETE	undefined	/employees
+20250802	00:30:56	b17afc55-8c21-4f74-8bd3-d8eb7ca5877c	DELETE	undefined	/employees
+20250802	00:31:13	b521aece-7708-4cc7-9cae-7c8a16979825	DELETE	undefined	/employees
+20250802	00:31:15	b024ca09-fe0e-47c5-bb4a-6f1603ddc150	DELETE	undefined	/employees
+20250802	00:31:15	28c2cb30-6453-4a18-9fbf-d44d964b187f	DELETE	undefined	/employees
+20250802	00:31:38	9cc1a53a-126e-4b4c-a245-364ebd62d66e	DELETE	undefined	/employees
+20250802	00:34:35	5fa9d727-c37b-434c-9d2a-a3be31ab68a0	DELETE	undefined	/employees
+20250802	00:34:55	5321afc3-e541-494e-8536-3011946d8624	DELETE	undefined	/employees
+20250802	00:35:03	96df1136-18dc-470d-9670-bd3005e98eb6	DELETE	undefined	/employees
+20250802	00:35:16	6f21f81e-e95d-4563-a8c9-0f9b9b901433	DELETE	undefined	/employees
+20250802	00:35:18	c955c1a8-7d03-4434-8dbd-5792d4c38de6	DELETE	undefined	/employees
+20250802	00:35:19	bd8a5572-6572-4342-986a-5ab683513cdd	DELETE	undefined	/employees
+20250802	00:35:20	7b26d1aa-6bc1-4ad4-a274-90a276976d63	DELETE	undefined	/employees
+20250802	00:35:21	5496a189-01e6-42ed-9902-fc9ff108a860	DELETE	undefined	/employees
+20250802	00:35:43	0da75646-776f-4e35-bc07-7020d4e98b0a	DELETE	undefined	/employees
+20250802	00:35:50	0cee2f3b-4483-4e34-90e4-3f9ce812aa51	DELETE	undefined	/employees
+20250802	00:36:34	b117fe93-67d4-4dc1-9350-9490637e9dc1	DELETE	undefined	/employees
+20250802	00:42:44	32bb984f-b02e-4413-9ead-f586bf06b94e	DELETE	undefined	/employees/3
+20250802	00:43:03	f61989a9-9945-4601-99c1-3b09225722ae	DELETE	undefined	/employees/3
+20250802	00:43:13	9f769ad0-403d-4825-830d-34f9f55ae1e2	DELETE	undefined	/employees/2
+20250802	01:02:59	631e82d8-d050-46a1-8c8f-37fc7677e245	DELETE	undefined	/employees
+20250802	01:08:39	6c94d877-145d-4f7f-91b3-12fb0498d99c	GET	undefined	/employees
+20250802	01:09:29	fa8bf954-a883-41fa-8d3b-87d8eb1bd134	PUT	undefined	/employees
+20250802	01:10:03	d0efd6e1-2357-4237-8fff-7faecf3be3fb	POST	undefined	/employees
+20250802	01:10:18	7ac9b0f9-1274-4383-ad94-46f5428a0268	POST	undefined	/employees
+20250802	01:10:27	82c3c4be-44fc-4101-a79b-d3f24ef74fa3	POST	undefined	/employees
+20250802	01:10:51	8ccbcaed-8333-4b11-9ced-d111fdc9aa7b	DELETE	undefined	/employees
+20250802	01:10:51	09dddd57-c1ba-4c77-846e-5aa6e675c8c9	TypeError": data.employees is not a function
+20250802	01:11:03	fb4361f1-15ce-41d4-b754-677a7f82eeba	DELETE	undefined	/employees
+20250802	01:11:03	9cba02cd-ef56-402e-a9fa-34d2e5273fc7	TypeError": data.employees is not a function
+20250802	01:14:34	b9b1a528-4454-4f1a-97bf-461365ff7437	DELETE	undefined	/employees
+20250802	01:14:53	2861b20a-fbc7-4b4f-b91b-360909668b2d	DELETE	undefined	/employees
+20250802	01:14:53	cbd79cf3-fb11-4f7d-95af-984a0ec941da	TypeError": data.employees is not a function
+20250802	01:15:00	c2edec95-911b-4687-ba41-9d7118c4ab28	DELETE	undefined	/employees
+20250802	01:15:00	b28aee77-78f1-44a9-9f43-57a565e6d344	TypeError": data.employees is not a function
+20250802	01:16:06	08c69ad3-76f6-45a9-b003-a3c0407e1319	DELETE	undefined	/employees
+20250802	01:16:06	2d8fb142-cc9d-42e2-90f7-32f38d69d3e4	TypeError": data.employee is not a function
+20250802	01:16:39	adb0e144-5e46-4314-a047-595326c3fe83	DELETE	undefined	/employees
+20250802	01:16:39	48d70e66-d44a-4e98-a9c9-9e2514904b65	TypeError": data.employees is not a function
+20250802	01:16:44	f99e4d86-f36b-4815-aabf-9e5ac980b2a2	DELETE	undefined	/employees
+20250802	01:16:44	43f16194-d7e2-4dcf-82cc-4ac41e32daee	TypeError": data.employees is not a function
+20250802	01:16:54	f6c6c169-6d9a-4ba5-b5b4-bcf548578956	DELETE	undefined	/employees
+20250802	01:16:54	c2a286a2-00f2-4044-89e6-ead7477627cc	TypeError": data.employees is not a function
+20250802	01:17:02	9614465a-4007-4eed-8485-54f38070d6fe	DELETE	undefined	/employees
+20250802	01:17:02	c42a68f4-4ea3-4132-b2ea-460a99b1ddf9	TypeError": data.employees is not a function
+20250802	01:17:08	e273b9e4-d4ce-4dae-9118-ab2b7b024ef4	POST	undefined	/employees
+20250802	01:17:11	5e2a04c9-b3c7-4a73-9db4-f335f02a90cf	POST	undefined	/employees
+20250802	01:17:16	2a7185d5-932d-414b-8573-22f42985c198	DELETE	undefined	/employees
+20250802	01:17:16	f1c2aebb-e22f-4fce-a836-370f7e55b8bb	TypeError": data.employees is not a function
+20250802	01:25:04	bc310b66-605f-48da-8472-6080dd645ad0	DELETE	undefined	/employees
+20250802	05:35:44	5cf93832-8e75-443f-97a4-00b475686c9e	PUT	undefined	/employees
+20250802	05:35:55	874c3d65-5ebb-45e2-8763-4cd13bc74b77	PUT	undefined	/employees
+20250802	05:36:04	c45ded20-6399-413f-b5eb-edc56e864441	PUT	undefined	/employees
+20250802	05:36:06	28243a91-53fb-4fde-a8de-f23246bd96fe	PUT	undefined	/employees
+20250802	05:52:47	2f2e391b-9623-47a1-8210-43320894334c	POST	undefined	/employees
+20250802	05:53:00	fb03e67e-0c81-4782-8120-34b465289af8	GET	undefined	/employees
+20250802	05:53:18	d73f75cd-7909-4185-b7e0-db499ecec98a	POST	undefined	/employees
+20250802	05:58:31	87077271-aa2d-4792-89b2-cd0aa2cda6cc	PUT	undefined	/employees
+20250802	05:58:44	7a2a781c-4971-48dd-8099-7066a8fbf106	DELETE	undefined	/employees
+20250802	07:39:35	1fb8c775-4502-45e3-beb1-0e4ac1bcaef3	POST	undefined	/register
+20250802	07:39:36	c2fa00cb-275e-486c-bf53-5dfd49d1272c	ReferenceError": req is not defined
+20250802	07:41:34	6d9684d4-9449-4082-b67e-6ce42a629779	POST	undefined	/register
+20250802	07:41:35	d65f5a6c-f202-49ba-b8b9-e4650c8576de	ReferenceError": req is not defined
+20250802	13:35:24	e2866ea3-3232-4288-a7a6-7a56de209976	POST	undefined	/register
+20250802	13:36:48	b040249c-2bfc-4b2f-a48a-214fe5e2cac5	POST	undefined	/register
+20250802	13:36:50	e826f1d6-ec0b-4103-bfa2-253435f8c30c	POST	undefined	/register
+20250802	13:44:02	9038b984-bc65-4006-a92c-30774c7d2d0b	POST	undefined	/register
+20250802	13:45:10	eca60adf-ca47-46f6-bfbb-aaa61c19aa41	POST	undefined	/register
+20250802	13:45:10	5d7a040b-54f0-4ba4-b173-30b3291be70b	ReferenceError": userDB is not defined
+20250802	13:45:16	cd5e5c7a-da0f-4314-973a-675f459558c1	POST	undefined	/register
+20250802	13:45:16	6981a085-2320-4646-9405-372c127cd3f2	ReferenceError": userDB is not defined
+20250802	13:45:19	df03355d-5308-4566-926d-68e0ec7874d0	POST	undefined	/register
+20250802	13:45:19	17edeb68-a4aa-4722-a86f-19bc296febad	ReferenceError": userDB is not defined
+20250802	13:48:01	4768d7ce-ce76-44c2-971e-fcfa0f48f4e0	POST	undefined	/register
+20250802	13:48:47	9c2caf56-be86-43c3-b340-64934aa83572	POST	undefined	/register
+20250802	13:48:51	622ceee2-33e7-4c9a-b4e6-a9f927c2a7d6	POST	undefined	/register
+20250802	13:49:27	20bc9564-0044-45a3-b687-bcc5c998491d	POST	undefined	/register
+20250802	13:49:31	12c0d1ba-1a20-47f6-bd4d-4ce73018c21b	POST	undefined	/register
+20250802	13:51:16	e25775b4-a725-4380-9307-0b4f22a81ebf	POST	undefined	/register
+20250802	13:53:28	d374c494-cb91-4254-adec-60f79c7f9224	POST	undefined	/register
+20250802	14:30:59	39e638de-be58-4ddd-8c72-482578f99fbb	POST	undefined	/register
+20250802	14:31:06	26d68c98-7416-42c7-8013-9c3acd9a2cf4	POST	undefined	/register
+20250802	14:31:53	845f3de2-9f71-496e-be55-c3e815b3157b	POST	undefined	/register
+20250802	14:37:36	fcc29488-ebcf-4b7b-afcb-e93032ae58c5	POST	undefined	/register
+20250802	20:38:20	00f8dac2-a500-424d-9f75-94b26c6cae6c	POST	undefined	/register
+20250802	20:38:36	03cddc8e-763b-4a4e-9d9c-4dc5b3d0e48c	POST	undefined	/register
+20250802	20:38:40	6b2e4238-453c-46fd-98a8-c4702d3c093e	POST	undefined	/register
+20250802	20:39:34	283cb990-e460-452f-bf1c-798ff8730266	POST	undefined	/register
+20250802	22:34:33	bfd146e6-3b74-4039-a759-842053d50dfd	POST	undefined	/register
+20250802	22:35:47	ffc582ea-19d5-4dc6-87fb-90307367bf69	POST	undefined	/register
+20250802	22:40:56	7763f5af-9dc9-4573-8d71-0962f3c27a54	POST	undefined	/register
+20250802	22:41:07	9b1de843-39f8-42b7-aac7-6cfd16b9f72d	POST	undefined	/register
+20250802	22:41:49	6b4589a5-2740-4ff0-be4c-4765c0c5c4be	POST	undefined	/register
+20250802	22:42:31	bc4d663f-8e48-4852-aac9-ac498d2c8537	POST	undefined	/register
+20250802	22:43:36	74de4b0f-2d72-4a21-aaf2-6a3db5ddcb7c	POST	undefined	/register
+20250803	16:11:46	a193d74b-f2e8-47c5-a7ac-b4ce2abdabac	POST	undefined	/register
+20250803	16:12:21	dd86586a-9a02-4b51-955e-5490bca8c955	POST	undefined	/auth
+20250803	16:12:28	22972f16-a3af-4f22-ad33-30a083ec87a9	POST	undefined	/auth
+20250803	16:12:29	66deba60-75a3-4b4d-be55-c8f3c0283ed2	POST	undefined	/auth
+20250803	16:13:26	c1376bde-2726-44a0-be96-f7b32931d2d7	POST	undefined	/auth
+20250803	16:13:54	ac02aa7c-f34f-44ba-a063-19a86e0f9814	POST	undefined	/auth
+20250803	16:14:02	ff7d87dd-2bec-4a0a-a269-d663e292f8f4	POST	undefined	/auth
+20250803	16:19:36	0e0d19a6-3523-4709-9163-6c1b2ea78491	POST	undefined	/auth
+20250803	16:19:44	3e266775-055c-4a1a-99a3-88420aa37a22	POST	undefined	/auth
+20250803	16:21:13	5dceae70-df32-411f-8eec-d5f22fbcacee	PUT	undefined	/auth
+20250803	16:21:31	fc8fe93e-831f-4b31-b30b-80fb92876235	PUT	undefined	/auth
+20250803	16:21:35	0fe3e4f1-140a-424b-a565-e6a53990a894	PUT	undefined	/auth
+20250803	16:21:37	fe1ec3e9-fea7-4bdc-91c8-46f53918eba0	PUT	undefined	/auth
+20250803	16:21:51	b5cbffec-401c-43b5-a972-90abccf28ddb	POST	undefined	/auth
+20250804	01:15:27	38dab49d-559f-4931-9cb7-3ac0c257d233	POST	undefined	/auth
+20250804	01:17:56	b575bc36-7e68-451b-8ed5-57de70521976	GET	undefined	/employees
+20250804	01:17:56	bccac4c7-ad74-4f2f-b897-d95206e26f85	TypeError": res.sendStastus is not a function
+20250804	01:24:56	cd4db600-17fc-405e-a143-b4c200b8fd72	GET	undefined	/employees
+20250804	01:24:56	01a448e8-4f2e-4f7d-bf1f-09014c30decd	TypeError": res.sendStastus is not a function
+20250804	01:25:13	8090eeae-9d2e-413a-a932-de8ee10a954f	GET	undefined	/employees
+20250804	01:25:13	5d9fe3fa-9d6e-461f-a096-b86f9e360449	TypeError": res.sendStastus is not a function
+20250804	01:25:35	b8e951af-5930-4fb7-9320-b714b9e5648f	GET	undefined	/employees
+20250804	01:25:35	71f4e1dd-a609-4c08-ad84-69e28bf1029c	TypeError": res.sendStastus is not a function
+20250804	01:26:17	bd284bfd-9cb4-4c22-a2a9-e76c0329d50a	GET	undefined	/employees
+20250804	01:26:17	c00a9043-141b-4e09-b622-36fd997a642e	TypeError": res.sendStastus is not a function
+20250804	01:28:51	7ea611f6-9aff-4a97-8604-c244a47c9d88	GET	undefined	/employees
+20250804	01:28:51	f3c9c739-6fc9-42c3-9ec5-733d1a85d2ce	TypeError": res.sendStastus is not a function
+20250804	01:30:46	aeda82d9-8da7-4edf-b97b-10254ca6bf04	GET	undefined	/employees
+20250804	01:30:46	4edcba83-86f2-48cf-81f4-1abc9e89a59d	TypeError": res.sendStastus is not a function
+20250804	01:35:09	d3a7056d-6949-4ed7-b370-9437aab6343f	POST	undefined	/auth
+20250804	01:50:32	3dfa16a7-38e1-4b47-945a-07df4683d24d	POST	undefined	/auth
+20250804	01:51:01	7f583894-6e73-4ae3-b4bf-0f504c9d11cf	GET	undefined	/employees
+20250804	01:51:01	75a365e6-6475-45ed-a943-1679c12701c3	TypeError": res.sendStastus is not a function
+20250804	02:07:41	d4a52fc3-3ffd-437f-9c4f-c535673dc285	GET	undefined	/employees
+20250804	02:07:56	fdd9a662-2c7d-4135-9fa9-83c2897bb70d	POST	undefined	/auth
+20250804	02:08:20	b3ef6019-2f64-4d2e-bd55-243e7913a770	GET	undefined	/employees
+20250804	02:23:09	f0ed919e-d9d1-4e4b-8c4e-944ef24827a7	POST	undefined	/employees
+20250804	17:59:24	65d78bf4-6216-4478-b5c7-c5d7a4033541	POST	undefined	/auth
+20250804	17:59:30	c8074625-ea3c-488d-88a9-0d7a11de4ee6	POST	undefined	/auth
+20250804	19:15:29	35eb6dc5-22f7-428f-b650-c742e83c2907	GET	undefined	/refresh
+20250804	19:17:47	c7259766-edf7-45d2-869b-0a7269771a33	POST	undefined	/auth
+20250804	19:20:07	564ea384-e04c-445e-860f-5528259008a7	GET	undefined	/refresh
+20250804	19:27:14	53f7462f-9c75-4b01-b496-46b017f02bf0	GET	undefined	/refresh
+20250804	19:30:52	78a144b2-4694-4524-85db-78af0d20d24e	POST	undefined	/auth
+20250804	19:31:55	d99a1c25-7a68-43ed-bf7a-33a79200a8a1	GET	undefined	/refresh
+20250804	19:39:18	a9db477c-f196-4ed1-b7cc-f72d9d3dd99b	GET	undefined	/refresh
+20250804	19:45:57	7368257c-096e-4175-a2ff-16e0718a3499	GET	undefined	/refresh
+20250804	19:46:40	027d4260-6a60-4cf6-9a2e-04d69fd7b353	GET	undefined	/refresh
+20250804	19:47:05	6403feb3-ef06-425a-bf25-6e6771a44266	POST	undefined	/auth
+20250804	19:54:07	e998f4c5-a10a-49d2-8e0b-3493fb8872ba	GET	undefined	/refresh
+20250804	19:54:29	5145c6aa-0c7b-4f46-b053-7bcc3c31873c	GET	undefined	/refresh
+20250804	19:55:06	8b307ba8-409c-447a-93ea-c669ba4121d7	GET	undefined	/refresh
+20250804	19:55:32	1ec9ab51-e8f1-4be8-9611-71c75bee6e8a	POST	undefined	/auth
+20250804	19:55:50	3f38af88-692b-48b0-9201-817c1f54ee4e	POST	undefined	/auth
+20250804	19:57:28	d97e7134-b941-44d4-9f3d-29e94b149caa	GET	undefined	/refresh
+20250804	20:56:18	d3249c19-f1f9-4785-9cde-0bf374855c94	GET	undefined	/refresh
+20250804	22:22:53	935b5f4b-3684-40d6-8db2-7feed69555b0	POST	undefined	/auth
+20250804	22:25:01	ad29dddd-e252-421a-aade-a73623d27ab4	POST	undefined	/auth
+20250804	22:25:12	775b3fa3-f291-4ae1-9828-f6431a0b89b6	GET	undefined	/refresh
+20250804	22:25:16	47e61637-7f1a-48fe-8fc9-086abcbd0397	GET	undefined	/refresh
+20250804	22:27:49	d89cd994-7638-48a9-b28b-b02269e2290b	GET	undefined	/refresh
+20250805	06:35:47	51e8ae35-5d38-4d2c-808f-2105dcc71614	POST	undefined	/auth
+20250805	06:36:10	2c82938b-923e-48a1-b521-e1a1806975a1	POST	undefined	/auth
+20250805	06:36:49	e95e9b13-bcf5-4557-b568-ffa916efea18	POST	undefined	/auth
+20250805	06:37:52	edecd4f4-d6e0-4ff4-ba83-475ffaf92c97	POST	undefined	/auth
+20250807	14:30:50	5989d076-e16a-48dd-82d0-9dd58ee6da5b	ReferenceError": whitelist is not defined
+20250807	14:35:13	164c2c8d-fef0-4ce3-b5bd-8f2b91e7d781	POST	undefined	/register
+20250807	14:39:08	3708cfb2-f4e1-43d4-9e11-790462d89b4e	POST	undefined	/register
+20250807	14:40:52	54f79cc9-2804-4b8a-9258-0ecdd4217485	POST	undefined	/register
+20250807	14:44:39	5648b23a-c05c-42a3-ac42-6ff6b7da215e	POST	undefined	/register
+20250807	14:45:40	271e21a2-8437-435a-a97b-3f07ef786384	POST	undefined	/register
+20250807	14:57:18	7a6e8533-a76e-4b4f-8005-76b200971f9a	POST	undefined	/register
+20250807	15:01:53	bb0c4803-7fce-433e-8baa-4d59461810d5	POST	undefined	/register
+20250807	15:49:38	fd9f4bf7-cc02-45bc-98c8-8937f8ed6d2b	POST	undefined	/register
+20250807	15:50:01	10ad9822-f6fc-4425-b86e-7e548e9bb637	POST	undefined	/register
+20250807	15:50:47	1e343bf2-0fc3-480c-9df8-a2eb81f4b7a5	POST	undefined	/auth
+20250807	15:52:32	1b686edb-9838-4f2f-844a-3373ca2130f3	GET	undefined	/auth
+20250807	15:52:32	4f5b8359-c78b-4c23-b8a0-d6eb03c75650	ReferenceError": Authorization is not defined
+20250807	15:54:48	135fd8c4-26ea-416c-bc64-f61907a3830e	GET	undefined	/auth
+20250807	15:54:48	2d757da6-5968-47f0-94b6-90a4ea67c87f	ReferenceError": Authorization is not defined
+20250807	15:55:04	7fc47522-76b0-4e4f-851b-3b5f10323db3	GET	undefined	/auth
+20250807	15:55:04	11d5200f-6dba-4a3b-bac9-5390c28713cb	ReferenceError": Authorization is not defined
+20250807	16:02:43	742b0471-6191-41da-b837-ebce91bb1506	GET	undefined	/auth
+20250807	16:02:52	f8fd2c6a-ecb4-4cd7-85a9-69ec783170a2	POST	undefined	/auth
+20250807	16:03:32	cdc0bbb0-592d-466a-ae2e-67753b8d65a8	GET	undefined	/employees
+20250807	16:04:02	26f6a68d-134d-4835-bcbc-6cb465a171b7	GET	undefined	/employees
+20250807	16:04:02	501b7660-b685-401a-95a0-f3da650feee8	TypeError": authHeader?.startWith is not a function
+20250807	16:05:50	2f346e4c-a257-4713-b6f8-e2d77d68ec9c	GET	undefined	/employees
+20250807	16:05:50	745486bf-6142-4b5c-bac8-d8901b24d057	TypeError": authHeader?.startWith is not a function
+20250807	16:08:15	785168bd-f1a9-48bd-bd43-8a255a3ba5e0	GET	undefined	/employees
+20250807	16:09:29	519c1802-5cbe-4087-89d0-29ea23d9e00e	GET	undefined	/auth
+20250807	16:09:36	f03bcafb-31c9-48e3-9161-b1116e0a1191	POST	undefined	/auth
+20250807	16:10:09	a9b5ccd3-138d-466c-9ba1-a38158bcf573	GET	undefined	/employees
+20250807	16:11:15	ba1eed3b-ff24-49bb-8b94-29bae84edf06	GET	undefined	/employees
+20250807	16:11:41	82e588e2-ac03-40ab-ad27-d982946e999e	GET	undefined	/employees
+20250807	16:11:42	2584180c-323d-4faf-9c8b-11d114fdc9a9	TypeError": Cannot read properties of undefined (reading 'username')
+20250807	16:13:27	5b01e374-750d-44d4-862a-1c166a4c9d90	GET	undefined	/employees
+20250807	16:20:55	92cf3cb5-e0a9-49af-b1cd-1c9a8f939de0	POST	undefined	/employees
+20250807	16:20:55	e04f91ca-7a51-499e-8619-cb13760a11ee	TypeError": res.sendStatus is not a function
+20250807	16:24:45	10b6e35e-cc09-4bfd-b7e7-3efb3d36bb5d	POST	undefined	/employees
+20250807	16:24:45	ffc2881f-ed37-4de2-a919-c486bb75343c	TypeError": res.status is not a function
+20250807	16:28:25	ab436ec3-f231-4f24-89a2-963d3f603062	POST	undefined	/employees
+20250807	16:33:18	6af00ea2-4696-4a04-b02b-b6cb5690760d	POST	undefined	/employees
+20250807	16:33:18	36c352cf-75e4-4130-aa6f-6ff56e222e70	TypeError": res.sendstatus is not a function
+20250807	16:33:40	661164f0-dddc-4018-b0b1-bb47cb29b190	POST	undefined	/employees
+20250807	16:33:40	21f6e261-09ba-42e0-8d86-5d49b24de183	TypeError": res.sendStatus is not a function
+20250807	16:35:21	309412c7-5dc6-4dd3-91ab-78b5f2c3cbd7	POST	undefined	/employees
+20250807	16:35:21	9ec3236f-a5f6-43f3-902c-5c23a7914191	ReferenceError": val is not defined
+20250807	16:38:21	2df01ffe-d93c-4a1c-9c8f-fe0f5d41854b	POST	undefined	/employees
+20250807	16:38:21	9d51f25e-d8f0-469b-bfcf-ce2154231a98	ReferenceError": value is not defined
+20250807	16:42:04	3831188d-2dd0-464c-922e-e7c5ba3c74dd	POST	undefined	/employees
+20250807	16:42:58	bd76cbfd-65a2-44a2-a178-e37ffb98cb0f	POST	undefined	/auth
+20250807	16:43:04	5798f990-bef1-45e1-8df9-d80dece60664	POST	undefined	/auth
+20250807	16:43:10	cfad9e8b-80fa-4371-86e5-5b6cd6e1f3a5	POST	undefined	/auth
+20250807	16:43:26	4ada18a2-db7c-4f61-be97-e57f3f26adaf	POST	undefined	/auth
+20250807	16:43:35	72850696-122b-42b4-9568-e415c0ea8035	POST	undefined	/employees
+20250807	16:44:15	fe084a7c-da66-4bac-be60-e9bf4ed44896	POST	undefined	/employees
+20250807	16:45:45	d7fbd2f3-c82a-461c-9797-03461887f668	POST	undefined	/employees
+20250811	13:27:49	103a1caf-4b06-487f-9f70-64a40cae5bf8	POST	undefined	/register
+20250811	13:34:17	dbf6ed7e-fe3d-43ce-be67-571a2b20f8ab	POST	undefined	/auth
+20250811	14:06:52	938bf46f-8b56-46b6-a060-81de3c8401ef	POST	undefined	/auth
+20250811	14:10:28	be56d1a1-7f7c-46d2-bba2-bfd18f090257	POST	undefined	/register
+20250811	14:17:20	155a7cd9-7507-48b8-b8ef-2852bd4e552c	POST	undefined	/register
+20250811	14:18:53	42835ab9-43b1-4432-a5f9-fef1f0052cf0	POST	undefined	/auth
+20250811	14:22:26	3c269b7f-1321-4366-a11e-6bbe1a9660aa	GET	undefined	/employees
+20250811	14:47:54	0431f28c-cd18-499c-9046-dcfc045b9aeb	PUT	undefined	/register
+20250811	14:48:17	d6efdacb-92c3-42f6-99c4-6bdb6d6a6566	POST	undefined	/register
+20250811	14:48:32	5b0dc30e-0fde-4b3e-9935-96d218d629f5	POST	undefined	/auth
+20250811	14:49:16	6cae4b96-3f21-4890-8c06-c25fcdedeb50	GET	undefined	/employees
+20250811	14:49:44	e1639271-b1ed-47ca-8e8a-fd47f596ef13	GET	undefined	/employees
+20250811	15:33:44	23bbb643-c6a4-458e-ac0b-935ff2e5279c	POST	undefined	/register
+20250811	15:34:05	326d4000-8703-4f4a-bee9-a21bf48785ca	PUT	undefined	/register
+20250811	15:34:30	d5a02f6a-275a-4f7e-a590-9a01a84cb98c	GET	undefined	/employees
+20250811	15:48:26	67541f55-3e3e-4c38-8f0c-a845cdf3db20	POST	undefined	/register
+20250811	15:49:43	d9e0f860-7122-48e0-a74c-cdd263718dfc	GET	undefined	/auth
+20250811	15:50:10	4ba7bfc9-9233-4c66-9ad6-e5c72024bb9c	POST	undefined	/auth
+20250811	15:51:41	961b69fe-49d3-455b-80d5-e64396d2c3df	POST	undefined	/auth
+20250811	15:52:30	5443c3cd-2ee4-4dd9-b66b-25f195de9fa0	POST	undefined	/auth
+20250811	15:53:14	b66cb6d2-a0e5-4332-98d1-6ad07483086b	GET	undefined	/employees
+20250811	16:05:55	b3670e13-f348-4ea6-a09d-ea3435a5d0c3	POST	undefined	/auth
+20250811	16:07:12	92dc540a-ebb9-4e3b-b726-c34e52100c0b	GET	undefined	/employees
+20250811	16:17:12	b110be1c-ebdf-437d-bde3-ea0d3b6d2c8c	POST	undefined	/employees
+20250811	17:01:34	fc3881c8-4680-4b70-abf2-eb8827b41c79	POST	undefined	/auth
+20250811	17:05:36	fd829ecb-307a-483d-814a-63919d3ca4f5	PUT	undefined	/register
+20250811	17:06:52	b8f0f2dc-c019-463e-a090-5a83dad8a6a4	PUT	undefined	/register
+20250811	17:07:06	4e5bdb41-6e27-45f7-9cd8-2a173fa6f2ec	PUT	undefined	/refresh
+20250811	17:24:21	5ce16430-b8fa-41b7-833f-ab28129c7a6d	POST	undefined	/auth
+20250811	17:25:18	84976752-71d9-4ce9-924a-137977a67982	GET	undefined	/employees
+20250811	17:27:31	0fa7310d-946c-4c5f-b1fa-6c1ee885dedf	GET	undefined	/employees
+20250812	07:30:29	adb1ee55-def3-4f86-bc81-ab9b2f98df11	POST	undefined	/register
+20250812	08:44:48	01d8d077-7e8f-4ecc-a3c4-5c3ca3043145	POST	undefined	/auth
+20250812	08:45:48	edad43c0-1732-412e-bba8-55d41358bdb3	POST	undefined	/auth
+20250812	08:48:19	61e11e7a-e82e-42a5-9797-1b7b5cdc7a91	GET	undefined	/refresh
+20250812	08:49:24	b7a4840e-1fd9-4047-bd2f-6bd7dcfd9c88	POST	undefined	/refresh
+20250812	08:49:40	4fe952b8-5445-4aa0-a9c8-94ab8e1ad3c3	POST	undefined	/auth
+20250812	08:50:19	6d9fdfde-5898-4cd7-8f9e-da47f52cd3f4	GET	undefined	/logout
+20250813	11:26:04	3df3d647-8e71-4e51-bed3-d55d64f005fa	POST	undefined	/auth
+20250813	11:26:46	78634cf4-98f2-46b1-b3f9-01c7d6db10f3	GET	undefined	/employees
+20250813	11:36:31	4f383c90-9ff6-43b7-8c6e-19b8ff4c139b	POST	undefined	/register
+20250813	11:42:15	912d7ad9-59b5-483e-97c5-fa66d4f73875	POST	undefined	/auth
+20250813	12:01:38	2ad914c3-621c-4d58-ac9a-ff8c2c09a168	POST	undefined	/employees
+20250813	12:22:26	87128377-80ac-483a-a28b-966880c8d236	POST	undefined	/auth
+20250813	12:25:04	2170c8df-a7b1-4a7f-ab1c-d784e0cbe977	POST	undefined	/auth
+20250813	12:31:11	362ce56a-b789-4f97-a1b6-34d56f99a879	POST	undefined	/auth
+20250813	12:31:57	ff767b2c-b634-4130-914d-602d47a2aa7f	GET	undefined	/employees
+20250813	12:40:43	2ed3ecda-c451-4910-bb03-ee68e7dabc66	POST	undefined	/auth
+20250813	12:42:39	05aadef0-fdb8-455a-9707-9f6703792f34	GET	undefined	/employees
+20250813	12:42:40	547a4d1d-5312-4b05-b7b3-52d6844e48d1	TypeError": Cannot read properties of undefined (reading 'username')
+20250813	13:00:27	dab175af-c4d0-44b0-bca8-9c9ca1dbdcac	POST	undefined	/employees
+20250813	13:00:27	a7f371af-972e-4192-bd91-640db521c89e	TypeError": Cannot read properties of undefined (reading 'username')
+20250813	13:34:20	6f2a9934-c7ee-435a-b538-12a5f9cef329	POST	undefined	/employees
+20250813	13:34:21	b691776d-a6af-4376-a06f-06c37c6e8174	TypeError": authHeader?.startWith is not a function
+20250813	13:48:22	9b1f17e5-41c1-4d41-bbc1-a9696082f189	POST	undefined	/employees
+20250813	13:48:23	e7ed129c-cea6-4fab-8893-358cea925f7b	TypeError": authHeader?.startWith is not a function
+20250813	13:48:34	0a43e6df-aed4-4e33-bd60-a89e81e925bb	POST	undefined	/employees
+20250813	13:48:34	b864bb53-d2c3-4032-ac57-fc75de2f8cbd	TypeError": authHeader?.startWith is not a function
+20250813	14:01:47	db2f3fdb-215b-47c9-a0da-24fc36221923	POST	undefined	/employees
+20250813	14:01:48	135345e3-b4e0-4a54-991d-268bb167ad6e	TypeError": authHeader?.starstWith is not a function
+20250813	14:21:40	a7455f23-a325-4bb7-a1e2-438ed6607724	POST	undefined	/employees
+20250813	14:21:41	a983ac79-c97a-4be3-acf0-b287b5563882	TypeError": Cannot read properties of undefined (reading 'username')
+20250813	15:02:17	aa6b0788-392b-4d64-bbb3-6b45c3837160	POST	undefined	/employees
+20250813	15:02:22	3c8ece6a-2e4a-4dda-8d38-5874d4947346	TypeError": Cannot read properties of undefined (reading 'username')
+20250813	15:02:31	bfe8a269-fbbb-441a-b695-a739d1626f27	POST	undefined	/employees
+20250813	15:02:31	610d6ef6-5ab2-4263-bfcd-1ebf07a8bb2d	TypeError": Cannot read properties of undefined (reading 'username')
+20250813	15:19:27	23a80a09-3f65-42a0-8914-60cc36c778b5	POST	undefined	/auth
+20250813	15:21:28	dc0567f8-fd04-4f3d-bf87-664e0851c55d	GET	undefined	/refresh
+20250813	15:21:28	9cec07f1-143e-46ec-9e20-70fe4382cc1d	SyntaxError": Unexpected end of JSON input
+20250814	10:37:04	3563ab4c-2800-4ed9-9f9e-5fc2bcf688cb	POST	undefined	/employees
+20250814	10:44:19	c02dadda-b9d5-4ffb-83fa-4f956b0bbf93	POST	undefined	/auth
+20250814	10:49:12	db3503d3-0a37-4d0a-a61d-ac6ece3edc94	POST	undefined	/auth
+20250814	10:49:57	e7190084-45a2-4bc9-bbc5-7fc222cc1fd2	POST	undefined	/auth
+20250814	10:51:18	acf708f1-efa4-47eb-a613-58a0e9c5fe3b	POST	undefined	/employees
+20250814	10:51:18	decb15d7-9a0c-4e72-8fb8-99e808ebe596	TypeError": req.roles.map is not a function
+20250814	10:58:47	6c417bce-42e4-4237-9cbb-c3762dd1e2b1	POST	undefined	/auth
+20250814	10:59:49	d0501e8a-65e0-4ae1-bbb3-504caa008282	GET	undefined	/refresh
+20250814	11:01:23	fe5a9806-9406-4b3e-a07f-e2d8997d5954	POST	undefined	/employees
+20250814	11:02:43	d26ddf27-ec1c-4ddf-a06d-aea09b5b4901	POST	undefined	/auth
+20250814	11:03:19	f5bf6d4c-0c54-4dd9-bd5a-429f477f1a55	GET	undefined	/employees
+20250814	11:03:43	46240e0b-8744-43c5-8f8a-e08d23d25362	GET	undefined	/employees
+20250814	11:04:27	90318c46-c385-42b4-a725-b74e4be41b73	GET	undefined	/employees
+20250814	11:04:55	b6a11fa0-39cc-487a-8c8e-700eff5c1392	POST	undefined	/employees
+20250814	11:04:55	d53eb18f-69f7-4d42-8485-95afb1759264	TypeError": req.roles.map is not a function
+20250814	11:15:55	c4230712-840a-45f0-91f5-1c62859347ec	POST	undefined	/employees
+20250814	11:15:55	6ed3921b-6dc7-40fb-8d85-cc5a64e99715	TypeError": Cannot read properties of undefined (reading 'find')
+20250814	11:26:31	c28a81fc-2bc0-422b-9515-e03fdc261093	POST	undefined	/employees
+20250814	11:26:31	be8bf3b0-af2d-48d8-9229-1e5275aa8ee4	TypeError": req.roles.map is not a function
+20250814	11:26:35	076220e3-0a76-489b-a831-94f2643ac148	POST	undefined	/employees
+20250814	11:26:35	a882d6a8-31b5-4f51-9bbc-c214dfe0e557	TypeError": req.roles.map is not a function
+20250814	11:26:54	60d5ed8a-ca87-443c-b277-1ab828530755	POST	undefined	/auth
+20250814	11:27:08	9f89a3d4-7a30-4f2b-befb-66d90d22520e	POST	undefined	/employees
+20250814	11:28:05	a4dd9e1c-9909-467e-b5d5-b9aecdab7107	PUT	undefined	/employees
+20250814	11:30:01	a89b0b23-951f-4335-af6e-66797423d414	GET	undefined	/employees
+20250814	11:30:46	e9d2df04-685a-4c07-89a2-ee1fa9eae3e8	PUT	undefined	/employees
+20250814	11:35:01	c90025ef-ca5f-4123-8428-3de2ec5ae32d	PUT	undefined	/employees
+20250814	11:38:48	41886e3b-0260-4a1a-b34e-ba817b98cd26	PUT	undefined	/employees
+20250814	11:42:33	ce17d22b-9a12-444f-b014-fdb624aab920	PUT	undefined	/employees
+20250814	11:42:55	92db029b-0c25-49ac-81e2-3a1436f42a61	PUT	undefined	/employees
+20250814	11:59:53	4a10431e-73a1-4cab-bcde-280c5d7e9fcf	PUT	undefined	/employees
+20250814	12:00:35	f71b289e-e12d-4db5-9d25-1c220f787e56	POST	undefined	/auth
+20250814	12:00:40	2a826a63-6994-4d15-be18-43596c74993c	POST	undefined	/auth
+20250814	12:01:31	43e4c012-e7c6-4b4d-9ef4-2c7290aa5c4d	PUT	undefined	/employees
+20250814	12:01:47	6e95a28d-26f4-43dd-87fc-af65bc1473b6	POST	undefined	/auth
+20250814	12:02:33	6eefdf8f-74ba-44dc-9d93-23b4070134ac	GET	undefined	/refresh
+20250814	12:02:50	87fa8187-db7c-4244-bcd0-7cf044be8c2d	PUT	undefined	/employees
+20250814	12:03:21	ca0d0371-8657-48e5-8685-baae4bcdd075	POST	undefined	/auth
+20250814	12:04:15	050cbfe6-81ba-4b3f-ac17-26bd131bbb3d	PUT	undefined	/employees
+20250814	12:06:25	44513cce-715d-4c73-b04d-64279d46b859	POST	undefined	/auth
+20250814	12:06:54	1202bf35-7072-409c-b6bf-a738011fcbdb	POST	undefined	/auth
+20250814	12:07:09	8686e9aa-0657-4003-aa83-48475e1a8189	POST	undefined	/auth
+20250814	12:07:26	b70546b5-e3a3-4206-83a7-ea2e55bca5ad	PUT	undefined	/employees
+20250814	12:13:27	e6baa1f7-56b6-4fef-bdd7-e38cedcf8f19	PUT	undefined	/employees
+20250814	12:14:12	09991411-cce2-4094-ada0-8847890f4b87	PUT	undefined	/employees
+20250814	12:15:53	5efc4baa-47ac-4bd0-9607-fafdc2da66cb	PUT	undefined	/employees
+20250814	12:16:31	5162349e-0b83-4196-92bb-078e48e22961	PUT	undefined	/employees
+20250814	12:16:43	9f225d7d-4fa7-4c45-9e8f-637eccae40ce	PUT	undefined	/employees
+20250814	12:17:11	2e4e8a11-c8ab-41e5-ad65-6e2018d6f163	PUT	undefined	/employees
+20250814	12:17:53	0b020c70-546c-492e-b631-8b6ae307726f	PUT	undefined	/employees
+20250814	12:19:39	be2ef313-a01c-4f83-9096-7c2636f43ed6	DELETE	undefined	/employees
+20250814	12:25:45	af65b8d0-123a-4693-9d2d-d7d53917da9a	DELETE	undefined	/employees
+20250814	12:25:54	4680c981-4441-46db-947d-c3da06a2ef05	DELETE	undefined	/employees
+20250814	12:28:34	42112340-8a3e-4a38-bd85-75da54851c7e	DELETE	undefined	/employees
+20250814	12:28:40	9c9b47f0-0aa6-4058-b3c4-4413c3adcac9	POST	undefined	/auth
+20250814	12:28:54	1155bae6-1892-4463-985d-c9fda6092d6d	DELETE	undefined	/employees
+20250814	12:29:15	209e9182-e37c-44aa-82e1-43905880d536	DELETE	undefined	/employees
+20250814	13:09:10	514f87bf-77dd-41da-ba04-2f6d60f28d5f	POST	undefined	/employees
+20250814	13:10:23	59ba47f0-5019-4709-a339-1001c719c533	POST	undefined	/auth
+20250814	13:10:56	32f0dcfe-2c2f-4c27-9496-51faf2c5bb3c	POST	undefined	/auth
+20250814	13:11:10	76e07b08-3f6e-46bb-b24b-549ec92f5a00	POST	undefined	/employees
+20250814	13:11:17	95fa7ed1-6215-4b51-b4cf-b7ef3a7c5059	POST	undefined	/employees
+20250814	13:12:10	99da432f-f69e-41fd-8174-5e5211938c2f	POST	undefined	/employees
+20250814	13:12:20	f11c08cb-d1ba-4f5e-862a-8345b5495d5b	POST	undefined	/auth
+20250814	13:12:33	4ddfbca0-886f-4478-83c3-d4560063f94a	POST	undefined	/employees
+20250814	13:13:17	56a62821-03ab-48b3-85cc-21feb3ec9fda	POST	undefined	/employees
+20250814	13:44:59	5d887b98-3f6f-457e-991c-59cd5d4cc986	Error": Not allowed by CORS
+20250814	13:46:43	906b1e7b-f3c3-4f01-ad9b-eb093bcb66a2	Error": Not allowed by CORS
+20250814	13:46:45	95d5fdfc-2fa5-4856-8f8f-4f2089fa54f0	Error": Not allowed by CORS
+20250814	13:51:14	3bc10417-c430-4f47-9b67-02b3188e7988	Error": Not allowed by CORS
+20250814	13:54:13	e40c38f0-4774-497e-bcfa-63f222b74456	Error": Not allowed by CORS
+20250814	13:54:18	b3baa802-5f83-48af-96af-50c65122e77b	Error": Not allowed by CORS
+20250814	13:54:32	89b82172-6ed1-4088-9c61-2e98290d1d0a	Error": Not allowed by CORS
+20250814	13:56:36	621534a2-40a6-417a-9705-3d1d04dae178	Error": Not allowed by CORS
+20250814	13:56:37	f4436ed1-157a-483e-bb7d-fe731e399b4a	Error": Not allowed by CORS
+20250814	13:57:05	987dcb9d-602d-4674-9a2b-112e2e9f15f1	Error": Not allowed by CORS
+20250814	13:57:37	61a88f6d-8b57-4ddd-8b66-800a48c899fa	Error": Not allowed by CORS
+20250814	14:00:53	6dfe003d-ff5c-4c93-8da8-d4b53bff84ad	POST	http://localhost:5173	/auth/register
+20250814	14:01:18	d83b2920-4403-47ec-9068-dd7c07f4fd5f	POST	http://localhost:5173	/auth/register
+20250814	14:02:33	7c529d96-35bd-4cba-a063-73d730ac68a6	POST	http://localhost:5173	/auth/register
+20250814	14:03:15	0644e49e-7cfa-48b2-b870-f9302a2c25ef	POST	http://localhost:5173	/auth/register
+20250814	14:04:06	291b4d83-4703-4318-9607-04941c8da340	POST	http://localhost:5173	/register
+20250814	14:07:04	ef5ed3a3-a00e-4753-8367-5a1da9261177	POST	http://localhost:5173	/register
+20250814	14:09:34	9015852f-7653-4994-9765-45cfd8c15fe8	POST	http://localhost:5173	/register
+20250814	14:09:50	e9427687-5798-4819-8ec3-404673e8c22c	POST	http://localhost:5173	/auth/login
+20250814	14:13:03	d0fcbed3-5880-4e25-845e-840b80e7051d	POST	http://localhost:5173	/auth/login
+20250814	14:15:18	6bb4edcb-d368-4dc8-a653-ca2787b358a3	POST	http://localhost:5173	/auth
+20250814	14:18:24	621a1082-1ac5-4dd4-b5f0-ba4a9e6d2f5c	POST	http://localhost:5173	/auth
+20250814	14:18:26	4b44d2e0-02e6-4387-aafa-f6206a96bbda	POST	http://localhost:5173	/auth
+20250814	14:18:28	73ad8abe-4278-4b4c-8811-56244499d634	POST	http://localhost:5173	/auth
+20250814	14:25:05	4d3b617d-4def-4cd6-8633-992cfd225c57	POST	http://localhost:5173	/auth
+20250814	14:26:42	9713a07e-a6d5-4c3a-839b-9ac1b303459f	POST	http://localhost:5173	/auth
+20250814	14:27:24	40509873-54c2-4984-ac78-1468693295e4	POST	http://localhost:5173	/auth

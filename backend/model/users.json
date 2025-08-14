@@ -1,0 +1,35 @@
+[
+{
+"username":"walt1",
+"rolss":{
+     "Admin": 5150,
+    "Editor": 1984,
+    "User": 2001
+
+},
+"password":"$2b$10$KqXf.QIiVSDbUf0PoWvzzuje6gnzIuAsd15jz7phUTGGHV5rsHc7W",
+"refreshToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IndhbHQxIiwiaWF0IjoxNzU0MzMzNzUxLCJleHAiOjE3NTQ0MjAxNTF9.4dQ4183NWE45slu8wvMu0rsEpB2u-QWG2yC_nZ19WEw"
+},
+
+
+{
+"username":"dave1",
+"rolss":{
+ "User": 2001
+},
+
+"password":"$2b$10$glE8t6icOfc/UGEyKECRnux8RjIFBz6xIrPevZ2J8sAnlXDrEvD6O","refreshToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IndhbHQxIiwiaWF0IjoxNzU0MzMzNzUxLCJleHAiOjE3NTQ0MjAxNTF9.4dQ4183NWE45slu8wvMu0rsEpB2u-QWG2yC_nZ19WEw"
+},
+{
+"username":"walt1",
+"rolss":{
+    "Editor": 1984,
+    "User": 2001
+
+},
+"password":"$2b$10$KqXf.QIiVSDbUf0PoWvzzuje6gnzIuAsd15jz7phUTGGHV5rsHc7W",
+"refreshToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IndhbHQxIiwiaWF0IjoxNzU0MzMzNzUxLCJleHAiOjE3NTQ0MjAxNTF9.4dQ4183NWE45slu8wvMu0rsEpB2u-QWG2yC_nZ19WEw"
+}
+
+
+]

@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@import "tailwindcss";
+
+/* 
+@theme {
+  --font-display: "satoshi", sans
+  --breakpoint-3xl: 1920px;
+  --color-avocado-100: ok1ch(0.99 00)
+} */
