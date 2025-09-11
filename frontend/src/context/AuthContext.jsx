@@ -12,7 +12,7 @@ export const AuthProvider = ({ children }) => {
       return null;
     }
   });
-
+console.log("user")
   useEffect(() => {
     if (user) {
       localStorage.setItem("user", JSON.stringify(user));
@@ -22,7 +22,12 @@ export const AuthProvider = ({ children }) => {
   }, [user]);
 
   const login = (userData) => setUser(userData);
-  const logout = () => setUser(null);
+  const logout = () => {
+  setUser(null);
+  localStorage.removeItem("user"); // clear storage
+};
+
+  // const logout = () => setUser(null);
 
   return (
     <AuthContext.Provider value={{ user, login, logout }}>

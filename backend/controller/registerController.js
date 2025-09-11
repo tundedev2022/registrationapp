@@ -43,10 +43,10 @@ const User = require("../model/User");
 const bcrypt = require("bcrypt");
 
 const handleNewUser = async (req, res) => {
-  const { user, pwd, email } = req.body;
+  const { user, email, password } = req.body;
 
   // Validate input
-  if (!user || !pwd || !email) {
+  if (!user || !email || !password) {
     return res.status(400).json({ message: 'Username, password, and email are required.' });
   }
 
@@ -64,7 +64,7 @@ const handleNewUser = async (req, res) => {
     }
 
     // Hash password
-    const hashedPwd = await bcrypt.hash(pwd, 10);
+    const hashedPwd = await bcrypt.hash(password, 10);
 
     // Create and store new user
     const result = await User.create({

@@ -17,7 +17,7 @@ export default function PasswordInput({ value, onChange, placeholder }) {
       <button
         type="button"
         onClick={() => setShow(!show)}
-        className="absolute right-2 top-2 text-gray-500 hover:text-gray-700"
+        className="absolute right-2 top-2 text-gray-500 hover:text-gray-700 cursor-pointer"
       >
         {show ? (
           <EyeSlashIcon className="h-5 w-5" />

@@ -1,41 +1,34 @@
-import { useContext } from "react";
+
 import { AuthContext } from "../context/AuthContext";
-import { Link, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { HomeIcon, ArrowRightOnRectangleIcon } from "@heroicons/react/24/outline";
+import { useContext } from "react";
 
 export default function Navbar() {
   const { user, logout } = useContext(AuthContext);
-  const navigate = useNavigate();
 
-  const handleLogout = () => {
-    logout();
-    navigate("/login");
-  };
 
+  console.log({ user })
   return (
-    <nav className="bg-blue-600 text-white p-4 flex justify-between items-center">
-      <div className="flex items-center gap-2">
-        <HomeIcon className="h-2 w-2" />
-        <span className="font-bold">MyApp</span>
+    <nav className="bg-green-900 text-white p-4 flex justify-between items-center">
+      <div className=" gap-2 px">
+        <button className="px-9 py-3 bg-gray-950 rounded hover:bg-blue-950 pointer-none " ><Link className="text-amber-50 text-sm font-bold" to="#" onClick={logout}>Logout</Link> </button>
       </div>
-      <div className="flex gap-4">
-        {user ? (
+      <div className=" font-bold flex text-4xl font-mono">MyApp</div>
+
+      <ul>
+
+
+        {!user && (
           <>
-            <span>{user.name}</span>
-            <button
-              onClick={handleLogout}
-              className="flex items-center gap-1 hover:text-gray-300"
-            >
-              <ArrowRightOnRectangleIcon className="h-5 w-5" /> Logout
-            </button>
+            <li><Link to='/register'></Link></li>
+            <li><Link to='/login'></Link></li>
           </>
-        ) : (
-          <>
-            <Link to="/login" className="hover:text-gray-300">Login</Link>
-            <Link to="/register" className="hover:text-gray-300">Register</Link>
-          </>
+
         )}
-      </div>
+
+
+      </ul>
     </nav>
   );
 }
